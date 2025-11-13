@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:background="#3F51B5"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:text="My Application"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Khối 01 -->
+    <TextView
+        android:id="@+id/block01"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#4DD0E1"
+        android:gravity="center"
+        android:text="01"
+        android:textColor="#FF5722"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@id/block02"
+        app:layout_constraintEnd_toStartOf="@id/block03"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/title" />
+
+    <!-- Khối 02 -->
+    <TextView
+        android:id="@+id/block02"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#66BB6A"
+        android:gravity="center"
+        android:text="02"
+        android:textColor="#FF5722"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/block05"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/block01" />
+
+    <!-- Khối 03 -->
+    <TextView
+        android:id="@+id/block03"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#AB47BC"
+        android:gravity="center"
+        android:text="03"
+        android:textColor="#FF5722"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@id/block04"
+        app:layout_constraintEnd_toStartOf="@id/block06"
+        app:layout_constraintStart_toEndOf="@id/block01"
+        app:layout_constraintTop_toBottomOf="@id/title" />
+
+    <!-- Khối 04 -->
+    <TextView
+        android:id="@+id/block04"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#81C784"
+        android:gravity="center"
+        android:text="04"
+        android:textColor="#FF5722"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@id/block05"
+        app:layout_constraintEnd_toStartOf="@id/block06"
+        app:layout_constraintStart_toEndOf="@id/block02"
+        app:layout_constraintTop_toBottomOf="@id/block03" />
+
+    <!-- Khối 05 -->
+    <TextView
+        android:id="@+id/block05"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#1E88E5"
+        android:gravity="center"
+        android:text="05"
+        android:textColor="#FF5722"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/block06"
+        app:layout_constraintStart_toEndOf="@id/block02"
+        app:layout_constraintTop_toBottomOf="@id/block04" />
+
+    <!-- Khối 06 Đỏ -->
+    <TextView
+        android:id="@+id/block06"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#E53935"
+        android:gravity="center"
+        android:text="06"
+        android:textColor="#FFFFFF"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@id/small06"
+        app:layout_constraintEnd_toStartOf="@id/block07"
+        app:layout_constraintStart_toEndOf="@id/block03"
+        app:layout_constraintTop_toBottomOf="@id/title" />
+
+    <!-- Khối 06 xanh -->
+    <TextView
+        android:id="@+id/small06"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#29B6F6"
+        android:gravity="center"
+        android:text="06"
+        android:textColor="#FFFFFF"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/block07"
+        app:layout_constraintStart_toEndOf="@id/block05"
+        app:layout_constraintTop_toBottomOf="@id/block06" />
+
+    <!-- Khối 07: Vàng -->
+    <TextView
+        android:id="@+id/block07"
+        android:layout_width="80dp"
+        android:layout_height="0dp"
+        android:background="#FFEB3B"
+        android:gravity="center"
+        android:text="07"
+        android:textColor="#FF5722"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/title" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
